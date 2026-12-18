@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aarthi T | Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f3f5f9;
+      color: #2d3748;
+      line-height: 1.6;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: #0f1b33;
+      padding: 14px 20px;
+      text-align: center;
+      z-index: 10;
+    }
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 15px;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #ffffff;
+    }
+    header {
+      background: linear-gradient(135deg, #0f1b33, #1e3a5f);
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 46px;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin: 12px 0 0;
+      font-size: 19px;
+      color: #cbd5e1;
+    }
+    .btn {
+      display: inline-block;
+      margin: 24px 6px 0;
+      padding: 10px 26px;
+      background: #3b82f6;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+    .btn:hover {
+      background: #2563eb;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #3b82f6;
+      padding: 8px 24px;
+    }
+    .btn-outline:hover {
+      background: #3b82f6;
+    }
+    main {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 30px 15px;
+    }
+    section {
+      background: white;
+      padding: 28px;
+      border-radius: 10px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 10px rgba(15, 27, 51, 0.08);
+    }
+    section h2 {
+      margin-top: 0;
+      color: #0f1b33;
+      font-size: 24px;
+      border-left: 5px solid #3b82f6;
+      padding-left: 12px;
+    }
+    .skills {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .skills li {
+      display: inline-block;
+      background: #e8f0fe;
+      color: #1e3a8a;
+      padding: 7px 16px;
+      margin: 5px 5px 5px 0;
+      border-radius: 6px;
+      font-weight: 500;
+      font-size: 15px;
+    }
+    .list {
+      padding-left: 20px;
+      margin: 0;
+    }
+    .list li {
+      margin-bottom: 8px;
+    }
+    .project {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .project h3 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: #0f1b33;
+    }
+    .project p {
+      margin: 4px 0;
+    }
+    .tag {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 13px;
+      padding: 2px 10px;
+      border-radius: 4px;
+      margin-top: 6px;
+    }
+    a {
+      color: #2563eb;
+      font-weight: 600;
+    }
+    .btn, .btn:hover {
+      color: white;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #64748b;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Aarthi T</h1>
+    <p>Web Developer | B.E. Computer Science &amp; Engineering Student</p>
+    <a class="btn" href="https://www.linkedin.com/in/aarthi-t-34ba033a5" target="_blank">LinkedIn</a>
+    <a class="btn btn-outline" href="https://github.com/aarthiithiruu-ship-it" target="_blank">GitHub</a>
+    <a class="btn btn-outline" href="#contact">Contact Me</a>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a B.E. Computer Science &amp; Engineering student at RVS College of Engineering &amp; Technology, Coimbatore (2023 - 2027). I enjoy building web pages using HTML and CSS and creating dashboards with Power BI. I am keen to learn cloud and web technologies.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>SQL</li>
+        <li>AWS / EC2</li>
+        <li>Power BI</li>
+        <li>Power Query</li>
+        <li>Excel</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>College Bus Tracking Web App</h3>
+        <p>A website to track the college bus location, built using HTML, CSS and a Maps/GPS API.</p>
+        <p><a href="https://github.com/aarthiithiruu-ship-it/rvs-bus-tracker" target="_blank">View on GitHub</a></p>
+      </div>
+
+      <div class="project">
+        <h3>Coffee House Sales Dashboard</h3>
+        <p>An interactive sales dashboard created with Power BI and Power Query.</p>
+        <span class="tag">Power BI | Power Query</span>
+      </div>
+
+      <div class="project">
+        <h3>Coffee &amp; Tea Sales Dashboard</h3>
+        <p>A sales analysis dashboard for coffee and tea products, created with Power BI and Power Query.</p>
+        <span class="tag">Power BI | Power Query</span>
+      </div>
+
+      <div class="project">
+        <h3>Online Food Delivery Customer Insight &amp; Order Analysis</h3>
+        <p>A dashboard to analyse customer insights and order data of an online food delivery business, created with Power BI and Power Query.</p>
+        <span class="tag">Power BI | Power Query</span>
+      </div>
+    </section>
+
+    <section id="certificates">
+      <h2>Internships, Training &amp; Certificates</h2>
+      <ul class="list">
+        <li>Data Analytics Training - ICT Academy (Infosys CSR)</li>
+        <li>Cloud &amp; AWS Internship - Prompt Infotech (Dec 2025 - Jan 2026)</li>
+        <li>Advanced Excel for Data Analytics Internship - App Innovation Technologies (Jan 2025)</li>
+        <li>Java Value Added Program - Emglitz Technologies (Feb - Mar 2025)</li>
+        <li>Flutter Training - NTCS (Mar 2026)</li>
+        <li>AI Revolution Workshop - LeSuccess (Feb 2025)</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:aarthiithiruu@gmail.com">aarthiithiruu@gmail.com</a></p>
+      <p>Phone: 8807849406</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/aarthi-t-34ba033a5" target="_blank">Aarthi T</a></p>
+      <p>GitHub: <a href="https://github.com/aarthiithiruu-ship-it" target="_blank">aarthiithiruu-ship-it</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Aarthi T
+  </footer>
+
+</body>
+</html>
